@@ -10,6 +10,7 @@
     "directory": "dashboard"
   },
   "compatibility_flags": [
-    "nodejs_compat"
+    "nodejs_compat",
+    "python_workers"
   ]
 }
